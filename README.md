@@ -9,7 +9,7 @@ Static website for Mondbahn. Plain HTML, CSS and JS. No build step.
 - `assets/mark.svg`, `assets/logo.svg`, `favicon.svg` the logo
 
 ## Things to set
-- Contact email: search `contact@mondbahn.in` in `index.html` (two places)
+- Contact email: search `contact@mondbahn.co` in `index.html` (two places)
 - Countdown target: `data-target` on `#count`
 - Custom domain: add a `CNAME` file with the domain on one line
 
