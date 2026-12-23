@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mondbahn mark">
-  <circle cx="32" cy="28" r="20" fill="none" stroke="#EEB471" stroke-width="3"/>
-  <circle cx="47.3" cy="15.1" r="5.5" fill="#E95925"/>
-  <path d="M6 55H58" stroke="#EEB471" stroke-width="3" stroke-linecap="square"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="#00161D"><style>@media (prefers-color-scheme:dark){svg{stroke:#FFFDF1}}</style><path d="M100 4A96 96 0 0 1 100 196" stroke-width="5"/><path d="M100 11A89 89 0 0 0 100 189" stroke-width="14"/></svg>
