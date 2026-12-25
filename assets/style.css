@@ -96,7 +96,6 @@ tr:last-child td,tr:last-child th{border-bottom:1px solid var(--band-line)}
 .band.plain{background:none;color:inherit}
 .dt th{color:var(--dim);border-color:var(--line)}.dt td{border-color:var(--line)}
 
-#pad{width:100%;height:320px;background:var(--bg2);border:1px solid var(--line);touch-action:none;cursor:crosshair;display:block;margin:28px 0 14px}
 .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .meta{font:500 11px/1.6 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-top:14px}
 .mail{font:400 clamp(24px,4.4vw,40px)/1.2 var(--display);margin:24px 0;word-break:break-all}
@@ -111,3 +110,11 @@ footer{padding:28px 48px;border-top:1px solid var(--line);font:500 11px/1.6 var(
   .letters{letter-spacing:.14em;font-size:clamp(24px,8vw,40px)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);margin-top:32px;border:1px solid var(--line)}
+.pillar{background:var(--bg);padding:26px 22px}
+.pillar b{display:block;font:400 21px/1.2 var(--display);font-style:italic;margin-bottom:8px}
+.pillar>span{font-size:14px;color:var(--dim);line-height:1.6}
+.position{background:#00161D;color:#fff;padding:36px 32px;margin-top:1px}
+.position p{font:400 clamp(20px,2.6vw,27px)/1.35 var(--display);font-style:italic;max-width:30em}
+.position em{color:#EEB471}
