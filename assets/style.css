@@ -55,7 +55,6 @@ h1{font:400 clamp(40px,7vw,62px)/1.12 var(--display);letter-spacing:-.01em;max-w
 .count div.c span{font:500 10.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
 .btn{display:inline-block;padding:13px 24px;font:600 13.6px/1 var(--body);letter-spacing:.04em;text-decoration:none;background:var(--acc);color:var(--on-acc);border:.8px solid var(--acc);border-radius:0;cursor:pointer}
 .btn.ghost{background:none;color:var(--fg);border-color:var(--line)}
-.stamp{position:absolute;right:48px;bottom:0;transform:rotate(-6deg);border:2px solid var(--coral);color:var(--coral);padding:10px 16px;font:600 11px/1.5 var(--body);letter-spacing:.16em;text-transform:uppercase;text-align:center;opacity:.9}
 
 /* sections */
 section.s{padding:90px 0;border-bottom:1px solid var(--line)}
@@ -84,7 +83,7 @@ summary .dot{width:14px;height:14px;border-radius:50%;flex:none}
 summary h3{flex:1}
 summary .pm{font:300 26px/1 var(--body);color:var(--acc-text)}
 details[open] .pm{transform:rotate(45deg)}
-details p{padding:0 0 24px 86px;color:var(--dim);max-width:70ch}
+details p{padding:0 0 24px 32px;color:var(--dim);max-width:70ch}
 
 .band{background:var(--band-bg);color:var(--band-fg);padding:72px 0;border-bottom:1px solid var(--line)}
 .band .code{color:var(--coral)}
@@ -106,8 +105,7 @@ tr:last-child td,tr:last-child th{border-bottom:1px solid var(--band-line)}
 footer{padding:28px 48px;border-top:1px solid var(--line);font:500 11px/1.6 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:700px){
   header.top{padding:18px 20px}footer{padding:24px 20px}
-  .stamp{position:static;display:inline-block;margin-top:36px}
-  .place{margin-left:0;width:100%}
+    .place{margin-left:0;width:100%}
   details p{padding-left:0}
   section.s{padding:64px 0}
   .letters{letter-spacing:.14em;font-size:clamp(24px,8vw,40px)}
